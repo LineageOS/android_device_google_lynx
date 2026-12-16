@@ -21,6 +21,14 @@
         </interface>
     </hal>
     <hal format="hidl">
+        <name>hardware.google.bluetooth.ext</name>
+        <version>1.0</version>
+        <interface>
+            <name>IBluetoothExt</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
         <name>hardware.google.bluetooth.sar</name>
         <version>1.1</version>
         <interface>
@@ -29,15 +37,8 @@
         </interface>
     </hal>
     <hal format="aidl">
-        <name>vendor.google.hardware.biometrics.face</name>
-        <interface>
-            <name>IFaceExt</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
         <name>vendor.google.wireless_charger</name>
-        <version>7-8</version>
+        <version>7-9</version>
         <interface>
             <name>IWirelessCharger</name>
             <instance>default</instance>
