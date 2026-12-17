@@ -1,6 +1,8 @@
+/data/vendor/bluetooth(/.*)? u:object_r:vendor_bt_data_file:s0
 /data/vendor/dump_touch u:object_r:vendor_touch_dump_file:s0
 /data/vendor/dump_touch/dump\.log u:object_r:vendor_touch_dump_file:s0
 /data/vendor/dump_touch/dumping u:object_r:vendor_touch_dump_file:s0
+/data/vendor/facedata(/.*)? u:object_r:face_vendor_data_file:s0
 /data/vendor/gps(/.*)? u:object_r:vendor_gps_file:s0
 /data/vendor/wifi(/.*)? u:object_r:vendor_wifi_vendor_data_file:s0
 /data/vendor/wireless_charger(/.*)? u:object_r:vendor_wlc_file:s0

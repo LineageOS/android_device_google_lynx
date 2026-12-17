@@ -1,5 +1,9 @@
+type vendor_bt_data_file, data_file_type, file_type;
+
 add_hwservice(hal_bluetooth_default, hal_bluetooth_coexistence_hwservice)
 
 set_prop(hal_bluetooth_default, vendor_bluetooth_prop)
 
 allow hal_bluetooth_default bt_device:chr_file rw_file_perms;
+allow hal_bluetooth_default vendor_bt_data_file:dir rw_dir_perms;
+allow hal_bluetooth_default vendor_bt_data_file:file create_file_perms;
